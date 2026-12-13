@@ -15,6 +15,11 @@ I'm a developer from Germany who enjoys building software around the games and c
 - [**SwitchPresence**](https://dekirai.crygod.de/switchpresence) — Bring your **Nintendo Switch** activity to Discord with Rich Presence. It includes **playtime tracking** and works **without downloading or installing an app**. Visit the site to get started.
 - [**MultiPresence**](https://github.com/Dekirai/MultiPresence) — Discord Rich Presence for games that don't support it natively. It detects supported games and lets you customize what appears on your profile.
 
+### Native PC Ports
+
+- [**Digimon World 4**](https://github.com/Dekirai/DW4_PC) — GCN Version ported to PC using Claude. Supports seamless online co-op and various QoL features.
+- [**Mega Man X Command Mission**](https://github.com/Dekirai/MMXCM_PC) — GCN Version ported to PC using Claude. Contains various QoL features.
+
 ### S4 League tools
 
 A set of utilities for exploring and working with S4 League's resources and interface files:
